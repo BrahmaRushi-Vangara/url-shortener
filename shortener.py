@@ -34,7 +34,7 @@ class URLShortener:
         if url is not None:
             self.clicks[code]+=1
         return url
-    def states(self,code):
+    def stats(self,code):
         if code not in self.code_to_url:
             return None
         return {
